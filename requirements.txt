@@ -1,0 +1,5 @@
+ultralytics
+opencv-python
+pandas
+numpy
+lapx>=0.5.2  # Required for ByteTrack

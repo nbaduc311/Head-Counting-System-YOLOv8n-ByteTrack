@@ -1,0 +1,11 @@
+# Custom Dataset Configuration for Stage 2
+path: /home/nbaduc/Documents/Head-Counting-System-YOLOv8n-ByteTrack/data/custom_dataset
+train: images/train
+val: images/val
+
+# Số lượng class (chỉ có 1 class là head)
+nc: 1
+
+# Tên các class
+names:
+  0: head

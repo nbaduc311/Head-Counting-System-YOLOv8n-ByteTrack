@@ -1,0 +1,8 @@
+# External Dataset Configuration for Stage 1
+path: /home/nbaduc/Documents/Head-Counting-System-YOLOv8n-ByteTrack/data/external_dataset
+train: images/train
+val: images/val
+# Số lượng class (chỉ có 1 class là head)
+nc: 1
+names:
+  0: head
